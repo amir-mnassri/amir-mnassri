@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Amir Mnassri 👋
 
-<!--
-**amir-mnassri/amir-mnassri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year engineering student at **ESPRIT** (Architecture IT & Cloud, ArcTIC), Tunis, Tunisia.
+I focus on **cloud, virtualization and DevOps**: building, automating and running infrastructure.
 
-Here are some ideas to get you started:
+**Looking for:** a 6-month end-of-studies internship (PFE) in **Cloud / DevOps**, starting January 2027 · Grand Tunis or remote/hybrid.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+| Area | What I do |
+|---|---|
+| Cloud & virtualization | Private cloud with OpenStack, virtualization concepts (KVM, VM vs containers) |
+| Networking | VLANs, routing and switching fundamentals, network security basics |
+| DevOps (in progress) | Linux administration, Git, CI/CD, Infrastructure as Code (Terraform, Ansible) |
+| Backend & data | FastAPI, PostgreSQL, React/Vite, machine learning pipelines |
+
+## Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **Battery predictive maintenance platform** | Web platform that predicts the health of lithium-ion batteries from the NASA Battery Dataset | FastAPI, PostgreSQL, React, Vite, Python |
+| **ML-WebApp** | Machine learning web app built during a summer internship (team project) | Python |
+
+> More projects and write-ups are being added: lab notes on Proxmox, Terraform and Ansible.
+
+## Certifications
+
+Network Security · AWS Academy · Hedera
+
+## Contact
+
+- 📧 amir.mnassri@esprit.tn
+- 💼 [linkedin.com/in/amir-mnassri](https://linkedin.com/in/amir-mnassri)
