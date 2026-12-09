@@ -18,7 +18,7 @@ I focus on **cloud, virtualization and DevOps**: building, automating and runnin
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Battery predictive maintenance platform** | Web platform that predicts the health of lithium-ion batteries from the NASA Battery Dataset | FastAPI, PostgreSQL, React, Vite, Python |
+| [**Battery Monitoring API**](https://github.com/amir-mnassri/battery-monitoring-api) | REST API of a predictive-maintenance platform for lithium-ion batteries (NASA Battery Dataset): JWT auth, SOH prediction, anomaly detection, Docker, CI with GitHub Actions | FastAPI, PostgreSQL, XGBoost, Docker, GitHub Actions |
 | **ML-WebApp** | Machine learning web app built during a summer internship (team project) | Python |
 
 > More projects and write-ups are being added: lab notes on Proxmox, Terraform and Ansible.
